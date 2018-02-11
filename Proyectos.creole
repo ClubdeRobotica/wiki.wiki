@@ -1,7 +1,7 @@
 La sección ''Proyectos'' del CdR está dividida en dos sub-secciones:
 
-        [[ProyectosInstitucionales|Proyectos Institucionales]]
-        [[ProyectosIndependientes|Proyectos Independientes]]
+        [[Proyectos Institucionales|ProyectosInstitucionales]]
+        [[Proyectos Independientes|ProyectosIndependientes]]
 
 Todo aquel que haya trabajado, que este trabajando actualmente, o que tenga una propuesta de proyecto en el área de robótica, está invitado a acercarse al CdR para compartirla y analizar su viabilidad.
 

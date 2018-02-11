@@ -5,28 +5,28 @@
 En este trabajo se presenta un sistema de desorbitación, mecánicamente sencillo y escalable para ser acoplado a microsatélites. El sistema permite aumentar el área de drag del satélite por medio de una vela de área rectangular capaz de expandirse en una proporción de 4:1.
 Para el diseño se utilizó como referencia un satélite hexagonal con una diagonal de 0.8m y una masa de 50kg, obteniendo una desorbitación completa al transcurrir 9 años desde la activación del dispositivo.
 
-|d|
+|{{https://github.com/ClubdeRobotica/wiki/blob/master/Deorbit/STELA.png|STELA sims}}|
 |Fig. 1|
 
 == Deorbit Device
 El dispositivo propuesto consiste de cuatro brazos telescópicos, conformado cada uno de ellos por tres cilindros huecos de aluminio. Alrededor de cada uno de estos brazos, se colocará un arrollamiento de cobre, por el que se hará circular una corriente para empujar, con la ayuda de imanes, los cilindros interiores hacia afuera. Entre estos brazos, se coloca una membrana que será la encargada de incrementar el área efectiva de drag. 
 
-|d||s|
+|{{https://github.com/ClubdeRobotica/wiki/blob/master/Deorbit/de%20atras.png|Fig2a}}||{{https://github.com/ClubdeRobotica/wiki/blob/master/Deorbit/de%20adelante.png|Fig2b}}|
 ||Fig. 2||
 
 En la Fig. 2 se muestra el dispositivo ya acoplado a un microsatélite. Para este caso particular, se utilizó un satélite de 70 cm de lado, cuyo área inicial es menor a 0.5m2, logrando un área final de 7.29m2 que hará caer al satélite en unos 9 años como se mostró en la figura 1.
 
-||||
+|{{https://github.com/ClubdeRobotica/wiki/blob/master/Deorbit/nodeployed.png|3a}}|{{https://github.com/ClubdeRobotica/wiki/blob/master/Deorbit/intdeploy.png|3b}}|{{https://github.com/ClubdeRobotica/wiki/blob/master/Deorbit/deployed.png|3c}}|
 |(a)|(b)|(c)|
 ||Fig. 3||
 
 == Deployment Mechanism
-||
+|{{https://github.com/ClubdeRobotica/wiki/blob/master/Deorbit/Crosssectionofthe%20telescopicarm.png|4}}|
 |Fig. 4|
 En la figura 5 se muestra el proceso de despliegue. En un primer momento, se hace circular por el devanado de cobre un pulso de corriente Ia, en sentido perpendicular al papel (la (x) indica que la corriente entra al papel y el (·) indica que la corriente sale) como se muestra en la Fig. 4a, esta corriente generará en el interior del solenoide un campo magnético representado por las flechas rojas. La polaridad opuesta del imán A, empuja el tubo interior hacia la derecha, en el sentido de la flecha verde, este proceso se repite varias veces, hasta que el cilindro interior haga tope con el final del cilindro intermedio. La polaridad del imán B mantendrá al tubo intermedio fijo en su posición.
 Una vez completado el paso anterior, se invierte el sentido de la corriente Ia, como se puede ver en la Fig. 4b, en este caso, el sentido del campo magnético también se invierte, por lo que ahora el imán B reacciona a él, moviendo el cilindro intermedio hacia la derecha, hasta hacer tope al final del cilindro exterior.
 
-||||
+|{{https://github.com/ClubdeRobotica/wiki/blob/master/Deorbit/Deployment_A.png|5a}}||{{https://github.com/ClubdeRobotica/wiki/blob/master/Deorbit/DeploymentB.png|5b}}|
 |Step (a)||Step (b)|
 ||Fig. 5||
 

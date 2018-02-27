@@ -3,9 +3,11 @@
 = Robot Seguidor de Luz =
 
 -----
-Responsables
+=== Responsables 2017 ===
 
+Ezequiel Molina
 
+Luis Vazquez 
 
 ----
 == Desarrollo en Kicad del Seguidor de Luz ==

@@ -42,8 +42,6 @@ A nivel académico, existen competencias a nivel nacional y mundial en las que p
 
 [[RSLHard/disenio.jpg]]
 
-**El reglamento completo se puede descargar desde la pagina: [[Reglamento Bahia Blanca|BahiaBlanca]]**
-
 === Histórico ===
 
 En el año 2012 el proyecto se dividió en dos ramas, una que siguió la linea del 2011 gobernada por un microcontrolador PIC y otra rama con Arduino.

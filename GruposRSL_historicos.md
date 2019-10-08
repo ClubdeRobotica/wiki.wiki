@@ -2,7 +2,7 @@
 
 ## 2013:
 
-### Grupo N.1. [[Atila | Atila]]
+### Grupo N.1. [[atila|Atila]]
 
  + Germán Ontivero.
 
@@ -12,18 +12,18 @@
 
  + Gustavo Spessot.
 
-### Grupo N.2. [[Choique]]
+### Grupo N.2. [[choique|Choique]]
 
  + Marco AR.
 
-### Grupo N.3. [[Bourbaki]]
+### Grupo N.3. [[bourbaki|Bourbaki]]
 
  + Ezequiel Molina.
 
  + Nicolás Ignacio.
 
   
-### Grupo N.4. [[eHermes]]
+### Grupo N.4. [[e Hermes|eHermes]]
 
  + Franco Becutti.
 

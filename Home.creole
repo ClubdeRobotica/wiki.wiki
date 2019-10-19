@@ -1,0 +1,10 @@
+= CdR UTN-FRC =
+
+
+{{https://github.com/ClubdeRobotica/wiki/blob/master/Principal/Logo-CdR.jpg}}
+
+El Club de Robótica es un emprendimiento extracurricular llevado a cabo por estudiantes de la Universidad Tecnológica Nacional - Facultad Regional Córdoba , orientado al diseño y construcción de plataformas robóticas móviles. Pueden acceder alumnos de cualquier carrera así como profesionales.
+
+En relación directa con la carrera de Ingeniería Electrónica, el CdR busca introducir a los alumnos de los primeros años a la ingeniería de aplicación y brindar apoyo a estudiantes de los cursos superiores que deseen realizar proyectos en el área de la robótica. El CdR también busca integrar a estudiantes de otras especialidades que deseen aprender (o aplicar sus conocimientos) sobre electrónica, software y mecánica en el área de la robótica.
+
+Desde mediados de 2017 el CdR también está participando en proyectos del área aeroespacial con proyectos para micro y nanosatélites.

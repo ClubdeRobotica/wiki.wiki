@@ -1,5 +1,8 @@
 = CdR UTN-FRC =
 
+===Wiki en construcción===
+//Esta wiki ha sido reactivada aqui en github, asi que actualmente estamos trabajando en mantenerla actualizada y navegable
+
 
 {{https://github.com/ClubdeRobotica/wiki/blob/master/Principal/Logo-CdR.jpg}}
 
